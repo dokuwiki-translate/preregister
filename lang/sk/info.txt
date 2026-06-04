@@ -1,0 +1,10 @@
+====Info====
+Ak ste si istí, že chcete odstrániť uvedené položky z dátového súboru, kliknite na tlačidlo ''Potvrdiť odstránenia''. Stĺpec ''vek''
+je doba, počas ktorej je položka v dátovom súbore. Uvedené sú iba položky staršie než nastavenie ''list_age''.
+Nastavenie ''list_age'' môžete zmeniť v správcovi konfigurácie.
+
+DokuWiki ukladá súbory ako čitateľné pre všetkých. Tlačidlo ''Zabezpečiť dátový súbor'' to zmení tak, aby dátový súbor mohol čítať iba
+webserver, ak váš webserver túto funkciu podporuje.
+
+
+
